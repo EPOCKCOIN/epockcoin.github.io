@@ -1,3 +1,3 @@
-# EPOK
+# EPOCK
 
 Make Your Mark.

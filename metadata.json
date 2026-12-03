@@ -1,16 +1,16 @@
 {
   "name": "Empty Pocket",
-  "symbol": "EPOK",
-  "description": "EPOK — Make Your Mark. A community meme token inspired by creativity, individuality, humor and internet culture.",
-  "image": "https://epokcoin.github.io/epok-logo.png",
-  "external_url": "https://epokcoin.github.io/",
+  "symbol": "EPOCK",
+  "description": "EPOCK — Make Your Mark. A community meme token inspired by creativity, individuality, humor and internet culture.",
+  "image": "https://epockcoin.github.io/epock-logo.png",
+  "external_url": "https://epockcoin.github.io/",
   "seller_fee_basis_points": 0,
   "attributes": [],
   "properties": {
     "category": "image",
     "files": [
       {
-        "uri": "https://epokcoin.github.io/epok-logo.png",
+        "uri": "https://epockcoin.github.io/epock-logo.png",
         "type": "image/png"
       }
     ]
